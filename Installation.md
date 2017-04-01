@@ -14,6 +14,12 @@ Git branch `master` works with GNOME Shell 3.18 up to 3.24.
 
 Prerequisites: automake, gnome-common, gettext, glib2 devel files
 
+#### Clone the git repo:
+```
+git clone https://github.com/eonpatapon/gnome-shell-extensions-mediaplayer.git
+cd gnome-shell-extensions-mediaplayer
+```
+
 #### System-wide:
 
     ./autogen.sh
