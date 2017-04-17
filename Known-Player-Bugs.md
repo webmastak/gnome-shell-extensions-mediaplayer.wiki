@@ -25,6 +25,9 @@ the position slider when the song is seeked from the extension or the player.
 ### RhythmBox does not implement the PlaylistChanged signal. Changing a playlist's name in RhythmBox is not reflected in the extension.
   * [bug report](https://bugzilla.gnome.org/show_bug.cgi?id=775207)
 
+### Quod Libet does not update it's metadata when song ratings change. This results in the new rating not showing up in the extension if set outside of the extension.(the player or from the command line) 
+  * [bug report](https://github.com/quodlibet/quodlibet/issues/2358)
+
 ## *Not* supported players
 
   * Nightingale 1.11 – no native MPRIS support, only a third-party v1 plugin
