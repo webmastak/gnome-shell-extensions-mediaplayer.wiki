@@ -1,5 +1,3 @@
-## Known Player Bugs
-
 ### Track position is not updated correctly
 
 Some players do not send the MPRIS "Seeked" signal so the extension can't update
