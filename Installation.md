@@ -1,5 +1,3 @@
-## Installation
-
 ### Via extensions.gnome.org
 
   * https://extensions.gnome.org/extension/55/media-player-indicator/
