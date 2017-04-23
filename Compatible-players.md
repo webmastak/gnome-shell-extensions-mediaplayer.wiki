@@ -1,5 +1,3 @@
-## Compatible players
-
 Any player that implements the [MPRIS v2](https://specifications.freedesktop.org/mpris-spec/latest/)
 [Player](https://specifications.freedesktop.org/mpris-spec/latest/Player_Interface.html) and optionally the [Playlists](https://specifications.freedesktop.org/mpris-spec/latest/Playlists_Interface.html) and/or [Tracklist](https://specifications.freedesktop.org/mpris-spec/latest/Track_List_Interface.html) interface(s) spec <b>correctly</b> is supported.
 
