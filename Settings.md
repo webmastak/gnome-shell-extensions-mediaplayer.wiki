@@ -1,4 +1,3 @@
-## Settings
 gnome-shell-extensions-mediaplayer can be easily configured through
 http://extensions.gnome.org, Tweak Tool, command-line `gnome-shell-extension-prefs` tool or gsettings cli.
 
