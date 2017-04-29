@@ -26,6 +26,9 @@ the position slider when the song is seeked from the extension or the player.
 ### Quod Libet does not update it's metadata when song ratings change. This results in the new rating not showing up in the extension if set outside of the extension(the player or from the command line) in version 3.8.1 or older. The bug has since been fixed for newer versions. 
   * [bug report](https://github.com/quodlibet/quodlibet/issues/2358)
 
+### The Spotify Linux client's MPRIS Implementation is basically borked. Volume doesn't work. The Position slider always resets back to 0 at any state change and so on...  
+  * [bug report](https://community.spotify.com/t5/Desktop-Linux-Windows-Web-Player/MPRIS-Implementation-is-severely-broken-in-the-Linux-client/td-p/1661880)
+
 ## *Not* supported players
 
   * Nightingale 1.11 – no native MPRIS support, only a third-party v1 plugin
