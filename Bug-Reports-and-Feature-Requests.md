@@ -13,4 +13,4 @@ Before filing a bug report:
 
 ## Feature Requests
 
-This extension has a fairly complete MPRIS client implementation but as noted above we are limited as to what we can do as far as controlling a player by the player itself. That being said if you have a feature you would like to see added roll up your sleeves and put in a Pull Request if you are so technically inclined. If not feel free to file a feature request. If the feature makes sense and is possible it'll probably be added.  
+This extension has a fairly complete MPRIS client implementation but as noted above we are limited as to what we can do as far as controlling a player by the player itself. That being said if you have a feature you would like to see added roll up your sleeves and put in a [Pull Request](https://github.com/eonpatapon/gnome-shell-extensions-mediaplayer/pulls) if you are so technically inclined. If not feel free to file a feature request. If the feature makes sense and is possible it'll probably be added.  
