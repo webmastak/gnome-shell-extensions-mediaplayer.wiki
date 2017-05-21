@@ -1,0 +1,9 @@
+Before requesting a feature or filing a bug report please note that this extension is a MPRIS(DBus Interface) client, what we can do is defined by what the player makes available over the interface. If the player exposes the MPRIS interface and implements it reasonably correct the player should work with this extension. We do our best to expose as much functionality as possible, but if a player does not expose an MPRIS interface at all, as is the case for example with Musique or what it does expose is broken and we can't work around it there's nothing we can do. If you find that your favorite player does not work at all with this extension or any other MPRIS applet/widget like the Ubuntu sound menu and such, you will need to file a feature request with the player to add MPRIS support. 
+
+## Bug Reports
+
+Before filing a bug report please build and install from source to make sure your bug has not already been fixed and be prepared to test potential fixes. If you are unable/unwilling to do so don't expect your issue to be solved. And please remember that no one gets paid to work on this extension, we do it because we enjoy it, so be patient and kind.
+
+## Feature Requests
+
+This extension has a fairly complete MPRIS client implementation but as noted above we are limited as to what we can do as far as controlling a player by the player itself. That being said if you have a feature you would like to see added roll up your sleeves and put in a Pull Request if you are so technically inclined. If not feel free to file a feature requests. If the feature makes sense and is possible it'll probably be added.  
