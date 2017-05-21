@@ -5,6 +5,8 @@ Before requesting a feature or filing a bug report please note that this extensi
 Before filing a bug report:
 - Please look though the issues, both open and closed to make sure not to file a duplicate issue.
 
+- Please make sure your issue is not already noted in the [Known Player Bugs](https://github.com/eonpatapon/gnome-shell-extensions-mediaplayer/wiki/Known-Player-Bugs) section.
+
 - Please build and install from source to make sure your bug has not already been fixed and be prepared to test potential fixes. If you are unable/unwilling to do so don't expect your issue to be solved.
 
 - Please remember that no one gets paid to work on this extension, we do it because we enjoy it, so be patient and kind.
