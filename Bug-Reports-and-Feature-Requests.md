@@ -1,13 +1,13 @@
-Before requesting a feature or filing a bug report please note that this extension is a MPRIS(DBus Interfaces) client, We do our best to expose as much functionality as possible but ultimately what we can do is defined by what the player makes available over the MPRIS interfaces. If the player exposes the MPRIS interface(s) and implements it/them reasonably correct the player should work with this extension. But if a player does not expose any MPRIS interfaces at all, as is the case for example with Musique or what it does expose is broken and we can't work around it there's nothing we can do. If you find that your favorite player does not work at all with this extension or any other MPRIS applet/widget (the Ubuntu sound menu for example), or that certain functionality that works with other players does not work with your chosen player you will need to file a feature request with the player to add MPRIS support, or file a bug report with the player to fix their broken MPRIS implementation. It is out of our hands. 
+Before requesting a feature or filing a bug report please note that this extension is a [MPRIS(DBus Interfaces)](http://specifications.freedesktop.org/mpris-spec/latest/) client, We do our best to expose as much functionality as possible but ultimately what we can do is defined by what the player makes available over the MPRIS interfaces. If the player exposes the MPRIS interface(s) and implements it/them reasonably correct the player should work with this extension. But if a player does not expose any MPRIS interfaces at all, as is the case for example with Musique or what it does expose is broken and we can't work around it there's nothing we can do. If you find that your favorite player does not work at all with this extension or any other MPRIS applet/widget (the Ubuntu sound menu for example), or that certain functionality that works with other players does not work with your chosen player you will need to file a feature request with the player to add MPRIS support, or file a bug report with the player to fix their broken MPRIS implementation. It is out of our hands. 
 
 ## Bug Reports
 
 Before filing a bug report:
-- Please look though the issues, both open and closed to make sure not to file a duplicate issue.
+- Please look though the [issues](https://github.com/eonpatapon/gnome-shell-extensions-mediaplayer/issues), both open and closed to make sure not to file a duplicate issue.
 
 - Please make sure your issue is not already noted in the [Known Player Bugs](https://github.com/eonpatapon/gnome-shell-extensions-mediaplayer/wiki/Known-Player-Bugs) section.
 
-- Please build and install from source to make sure your bug has not already been fixed and be prepared to test potential fixes. If you are unable/unwilling to do so don't expect your issue to be solved.
+- Please [build and install from source](https://github.com/eonpatapon/gnome-shell-extensions-mediaplayer/wiki/Installation) to make sure your bug has not already been fixed and be prepared to test potential fixes. If you are unable/unwilling to do so don't expect your issue to be solved.
 
 - Please remember that no one gets paid to work on this extension, we do it because we enjoy it, so be patient and kind.
 
