@@ -7,7 +7,7 @@ Before filing a bug report:
 
 - Please make sure your issue is not already noted in the [Known Player Bugs](https://github.com/eonpatapon/gnome-shell-extensions-mediaplayer/wiki/Known-Player-Bugs) section.
 
-- Please [build and install from source](https://github.com/eonpatapon/gnome-shell-extensions-mediaplayer/wiki/Installation) to make sure your bug has not already been fixed and be prepared to test potential fixes. If you are unable/unwilling to do so don't expect your issue to be solved.
+- Please [build and install from source](https://github.com/eonpatapon/gnome-shell-extensions-mediaplayer/wiki/Installation) to make sure your issue has not already been resolved and be prepared to test potential fixes. If you are unable/unwilling to do so solving your problem may be difficult or impossible.
 
 - Please remember that no one gets paid to work on this extension, we do it because we enjoy it, so be patient and kind.
 
