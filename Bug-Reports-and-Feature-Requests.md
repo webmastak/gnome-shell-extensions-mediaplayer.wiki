@@ -9,6 +9,8 @@ Before filing a bug report:
 
 - Please [build and install from source](https://github.com/eonpatapon/gnome-shell-extensions-mediaplayer/wiki/Installation) to make sure your issue has not already been resolved and be prepared to test potential fixes. If you are unable/unwilling to do so solving your problem may be difficult or impossible.
 
+- Please include your Distro name and version, GNOME Shell version, the name of the player(s) that exhibit the issue, and a concise description of your issue and be prepared to provide additional information upon request. If the creator of an issue does not respond to additional information requests or does not follow up with requests to test fixes in a timely manner it will be assumed that the issue is resolved and the issue will be closed.     
+
 - Please remember that no one gets paid to work on this extension, we do it because we enjoy it, so be patient and kind.
 
 ## Feature Requests
