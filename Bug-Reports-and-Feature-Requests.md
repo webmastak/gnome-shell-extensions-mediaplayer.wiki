@@ -2,7 +2,6 @@ Before requesting a feature or filing a bug report please note that this extensi
 
 ## Bug Reports
 
-Before filing a bug report:
 - Please look though the [issues](https://github.com/eonpatapon/gnome-shell-extensions-mediaplayer/issues?utf8=%E2%9C%93&q=is%3Aissue), both open and closed to make sure not to file a duplicate issue.
 
 - Please make sure your issue is not already noted in the [Known Player Bugs](https://github.com/eonpatapon/gnome-shell-extensions-mediaplayer/wiki/Known-Player-Bugs) section.
