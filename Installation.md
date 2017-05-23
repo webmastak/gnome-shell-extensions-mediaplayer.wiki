@@ -10,7 +10,11 @@
 
 Git branch `master` works with GNOME Shell 3.18 up to 3.24.
 
-Prerequisites: automake, gnome-common, gettext, glib2 devel files
+Dependencies: automake, gnome-common, gettext, glib2 devel files
+
+#### Installing the Dependencies in Ubuntu/Debian:
+
+```sudo apt-get install git automake gnome-common gettext libglib2.0-dev```
 
 #### Clone the git repo:
 ```
