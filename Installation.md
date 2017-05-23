@@ -16,6 +16,10 @@ Dependencies: automake, gnome-common, gettext, glib2 devel files
 
 ```sudo apt-get install git automake gnome-common gettext libglib2.0-dev```
 
+#### Installing the Dependencies in Fedora:
+
+```sudo dnf install git automake gnome-common gettext glib2-devel```
+
 #### Clone the git repo:
 ```
 git clone https://github.com/eonpatapon/gnome-shell-extensions-mediaplayer.git
