@@ -20,9 +20,7 @@ the position slider when the song is seeked from the extension or the player.
 ### GNOME Music
 
 Crashes if the GoTo method on the Tracklist interface is called.
-  * Until this is fixed users will not be able to switch songs via the track list with GNOME Music, since the 
-
-GoTo method has been blacklisted for GNOME music.
+  * Until this is fixed users will not be able to switch songs via the track list with GNOME Music, since the GoTo method has been blacklisted for GNOME music.
   * [bug report](https://bugzilla.gnome.org/show_bug.cgi?id=779052)
 
 Does not provide complete metadata for the Tracklist interface.(No cover art for upcoming songs)
