@@ -6,4 +6,4 @@ http://extensions.gnome.org, Tweak Tool, or the command-line `gnome-shell-extens
     The status template text can be formatted with the [Pango markup](https://developer.gnome.org/pango/stable/PangoMarkupFormat.html)
     syntax. Placeholders will be replaced with the actual value of the playing track.
 
-    Placeholders: {playerName} {trackAlbum} {trackArtist} {trackNumber} {trackTitle}
+    <b>Placeholders:</b> {playerName} {trackAlbum} {trackArtist} {trackNumber} {trackTitle}
