@@ -22,7 +22,7 @@ Dependencies: automake, gnome-common, gettext, glib2 devel files
 
 #### Clone the git repo:
 ```
-git clone https://github.com/eonpatapon/gnome-shell-extensions-mediaplayer.git
+git clone https://github.com/JasonLG1979/gnome-shell-extensions-mediaplayer.git
 cd gnome-shell-extensions-mediaplayer
 ```
 
