@@ -2,6 +2,10 @@
 
   * https://extensions.gnome.org/extension/55/media-player-indicator/
 
+### Via a release on GitHub (Please note that only the latest release is supported) 
+
+  * https://github.com/JasonLG1979/gnome-shell-extensions-mediaplayer/releases
+
 ### Packages
 
   * Arch Linux - [AUR package](https://aur.archlinux.org/packages/gnome-shell-extension-mediaplayer-git) by Alucryd
