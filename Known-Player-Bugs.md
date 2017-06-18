@@ -45,6 +45,9 @@ Does not implement the PlaylistChanged signal. Changing a playlist's name in Rhy
 Does not update it's metadata when song ratings change. This results in the new rating not showing up in the extension if set outside of the extension(the player or from the command line) in version 3.8.1 or older. The bug has since been fixed in 3.9. 
   * [bug report](https://github.com/quodlibet/quodlibet/issues/2358)
 
+Doesn't send a linear volume value as it should to MPRIS but instead a cubic value. This results in their volume slider and ours not being in sync.
+  * [bug report](https://github.com/quodlibet/quodlibet/issues/2439)
+
 ### The Spotify
 
 The Linux client's MPRIS Implementation is basically borked. Volume doesn't work. The Position slider always resets back to 0 at any state change and so on... Don't file bug reports about Spotify. They will be closed. 
