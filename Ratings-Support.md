@@ -2,7 +2,7 @@ The MPRISv2 spec defines userRating as "A user-specified rating. This should be 
 
 With the exception of versions of Pithos that have the support for setting ratings via MPRIS, ratings are represented in the extension UI as a truncated 5 star scale.
 
-Number of stars = truncate(userRating * 5). 1.0 = 5 stars, 0.9 to 0.8 = 4 stars, 0.7 to 0.6 = 3 stars, 0.5 to 0.4 = 2 stars, 0.3 to 0.2 = 1 star, 0.1 to 0.0 = 0 stars.
+Number of stars = truncate(userRating * 5). 1.0 = 5 stars, 0.9 and 0.8 = 4 stars, 0.7 and 0.6 = 3 stars, 0.5 and 0.4 = 2 stars, 0.3 and 0.2 = 1 star, 0.1 and 0.0 = 0 stars.
 
 In versions of Pithos that have the support for setting ratings via MPRIS ratings follow the Pithos/Pandora rating system and function much like ratings in the Pithos UI. 
    
