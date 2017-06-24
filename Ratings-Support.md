@@ -1,5 +1,11 @@
 The MPRISv2 spec defines userRating as "A user-specified rating. This should be in the range 0.0 to 1.0" Ratings are read only according to MPRISv2 spec, there is no method provided in the spec for setting ratings. Many players provide the userRating in the tracks metadata. This extension will show the ratings of any player that provides them according to spec, but the ability to set ratings has to be implemented on a player by player basis generally by the developer of the player or by the interested party.
 
+With the exception of versions of Pithos that have the support for setting ratings via MPRIS, ratings are represented in the extension UI as a truncated 5 star scale.
+
+Number of stars = truncate(userRating * 5). 1.0 = 5 stars, 0.9 to 0.8 = 4 stars, 0.7 to 0.6 = 3 stars, 0.5 to 0.4 = 2 stars, 0.3 to 0.2 = 1 star, 0.1 to 0.0 = 0 stars.
+
+In versions of Pithos that have the support for setting ratings via MPRIS ratings follow the Pithos/Pandora rating system and function much like ratings in the Pithos UI. 
+   
 ## Players with support for setting ratings
 
 Nuvola Player<br>
