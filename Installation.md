@@ -30,15 +30,12 @@ git clone https://github.com/JasonLG1979/gnome-shell-extensions-mediaplayer.git
 cd gnome-shell-extensions-mediaplayer
 ```
 
-#### System-wide:
+#### Build and Install:
 
-    ./autogen.sh
-    make
-    sudo make install
+    ./build
 
-#### In your ~/.local directory:
+#### Build a zip file:
 
-    ./autogen.sh
-    make install-zip
+    ./build --zip-file
 
 Restart the shell and then enable the extension.
