@@ -14,11 +14,11 @@
 
 Git branch `master` works with GNOME Shell 3.18 up to 3.24.
 
-Dependencies: automake, gnome-common, gettext, glib2 devel files
+Dependencies: meson, gnome-common, gettext, glib2 devel files
 
 #### Installing the Dependencies in Ubuntu/Debian:
 
-```sudo apt-get install git automake gnome-common gettext libglib2.0-dev```
+```sudo apt-get install git meson gnome-common gettext libglib2.0-dev```
 
 #### Installing the Dependencies in Fedora:
 
