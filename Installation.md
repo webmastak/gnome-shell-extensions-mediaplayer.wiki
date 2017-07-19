@@ -22,7 +22,7 @@ Dependencies: meson, gnome-common, gettext, glib2 devel files
 
 #### Installing the Dependencies in Fedora:
 
-```sudo dnf install git automake gnome-common gettext glib2-devel```
+```sudo dnf install git meson gnome-common gettext glib2-devel```
 
 #### Clone the git repo:
 ```
