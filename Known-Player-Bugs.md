@@ -49,6 +49,10 @@ Doesn't send a linear volume value as it should to MPRIS but instead a cubic val
   * We workaround this by properly scaling the volume for them making it a linear value.
   * [bug report](https://github.com/quodlibet/quodlibet/issues/2439)
 
+Shuffle and LoopStatus is broken.
+  * Quod Libet is blacklisted from the shuffle and repeat widget.
+  * [bug report](https://github.com/quodlibet/quodlibet/issues/2482)
+
 ### The Spotify
 
 The Linux client's MPRIS Implementation is basically borked. Volume doesn't work. The Position slider always resets back to 0 at any state change and so on... Don't file bug reports about Spotify. They will be closed. 
