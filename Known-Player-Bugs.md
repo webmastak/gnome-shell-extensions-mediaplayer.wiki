@@ -28,7 +28,13 @@ Does not provide complete metadata for the Tracklist interface.(No cover art for
 
 ### Clementine
 
-*Claims* to support the  Tracklist interface but due to internal errors always returns an empty tracklist.
+Clementine's Tracklist interface is broken.
+  * [bug report](https://github.com/clementine-player/Clementine/issues/5794)
+  * [bug report](https://github.com/clementine-player/Clementine/issues/5795)
+
+Cover art flickers at track change.
+  * [bug report](https://github.com/clementine-player/Clementine/issues/5796)
+
 
 ### gmusicbrowser
 
