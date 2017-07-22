@@ -53,10 +53,13 @@ Shuffle and LoopStatus is broken.
   * Quod Libet is blacklisted from the shuffle and repeat widget.
   * [bug report](https://github.com/quodlibet/quodlibet/issues/2482)
 
-### The Spotify
+### Spotify
 
 The Linux client's MPRIS Implementation is basically borked. Volume doesn't work. The Position slider always resets back to 0 at any state change and so on... Don't file bug reports about Spotify. They will be closed. 
   * [bug report](https://community.spotify.com/t5/Desktop-Linux-Windows-Web-Player/MPRIS-Implementation-is-severely-broken-in-the-Linux-client/td-p/1661880)
+
+Can't Raise player via MPRIS in the flatpak app. 
+  * [bug report](https://github.com/flathub/com.spotify.Client/issues/4)
 
 ### Banshee
 
