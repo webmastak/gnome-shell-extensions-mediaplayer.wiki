@@ -1,4 +1,4 @@
-The MPRIS Spec is vague and confusing at first glance. Before you write one single line of code, do yourself and everyone else a favor and read it completely, and after that read it a few more times. And then when you think you understand it, read it again.
+The [MPRIS Spec](https://specifications.freedesktop.org/mpris-spec/latest/) is vague and confusing at first glance. Before you write one single line of code, do yourself and everyone else a favor and read it completely, and after that read it a few more times. And then when you think you understand it, read it again.
 
 It is very tempting to copy and paste someone else's implementation and call it a day. **DO NOT DO THAT.** There is a **very** good chance that the other person's implementation is broken in at least one way or another. Very few Players get it 100% right as you can see [here](https://github.com/JasonLG1979/gnome-shell-extensions-mediaplayer/wiki/Known-Player-Bugs).
 
