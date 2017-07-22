@@ -36,9 +36,10 @@ Clementine's TrackList interface is broken.
 Cover art flickers at track change.
   * [bug report](https://github.com/clementine-player/Clementine/issues/5796)
 
-Clementine's PlayList interface sends PlaylistCount prop change signals with a string value instead of a UInt32 as it should be.
+Clementine's PlayList interface is broken.
   * Clementine is blacklisted from the PlayList widget.
   * [bug report](https://github.com/clementine-player/Clementine/issues/5797)
+  * [bug report](https://github.com/clementine-player/Clementine/issues/5798)
 
 
 ### gmusicbrowser
