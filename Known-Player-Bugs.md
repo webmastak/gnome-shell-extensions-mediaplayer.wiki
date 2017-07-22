@@ -28,12 +28,17 @@ Does not provide complete metadata for the Tracklist interface.(No cover art for
 
 ### Clementine
 
-Clementine's Tracklist interface is broken.
+Clementine's TrackList interface is broken.
+  * Clementine is blacklisted from the TrackList widget.
   * [bug report](https://github.com/clementine-player/Clementine/issues/5794)
   * [bug report](https://github.com/clementine-player/Clementine/issues/5795)
 
 Cover art flickers at track change.
   * [bug report](https://github.com/clementine-player/Clementine/issues/5796)
+
+Clementine's PlayList interface sends PlaylistCount prop change signals with a string value instead of a UInt32 as it should be.
+  * Clementine is blacklisted from the PlayList widget.
+  * [bug report](https://github.com/clementine-player/Clementine/issues/5797)
 
 
 ### gmusicbrowser
