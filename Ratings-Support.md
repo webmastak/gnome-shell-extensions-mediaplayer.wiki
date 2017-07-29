@@ -16,9 +16,9 @@ Quod Libet<br>
 Lollypop<br>
 Pithos
 
-The easiest way to enable the ability for this extension to set ratings in your player of choice is to ask them to implement this simple non-standard ratings interface:
-
 ### Setting Ratings
+
+The easiest way to enable the ability for this extension to set ratings in your player of choice is to ask them to implement this simple non-standard ratings interface:
 
 ### Interface
 
