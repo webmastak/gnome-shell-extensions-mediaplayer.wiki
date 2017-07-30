@@ -8,13 +8,11 @@ In versions of Pithos that have the support for setting ratings via MPRIS rating
    
 ## Players with support for setting ratings
 
-Nuvola Player<br>
-Banshee<br>
-Rhythmbox<br>
-Guayadeque<br>
-Quod Libet<br>
-Lollypop<br>
-Pithos
+<b>Nuvola Player</b>: <i>via Nuvola specific MPRIS Methods</i><br>
+<b>Rhythmbox</b>: <i>via a Rhythmbox specific DBus interface</i><br>
+<b>Quod Libet</b>: <i>via the command line</i><br>
+<b>Lollypop</b>: <i>via the command line or in newer versions via the ExtensionSetRatings interface</i><br>
+<b>Pithos</b>: <i>via a Pithos specific MPRIS Extension</i>
 
 ### Setting Ratings
 
