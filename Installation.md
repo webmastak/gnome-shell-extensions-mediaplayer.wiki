@@ -14,9 +14,13 @@
 
 Git branch `master` works with GNOME Shell 3.18 up to 3.24.
 
-Dependencies: meson, gnome-common, gettext, glib2 devel files
+Dependencies: meson(0.40+), gnome-common, gettext, glib2 devel files
 
 #### Installing the Dependencies in Ubuntu/Debian:
+
+Ubuntu 16.04 user will need to install the backports version of meson.
+
+```sudo apt-get install -t xenial-backports meson```
 
 ```sudo apt-get install git meson gnome-common gettext libglib2.0-dev```
 
