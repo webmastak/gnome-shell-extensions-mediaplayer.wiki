@@ -21,6 +21,7 @@ This extension has been tested with:
   * Guayadeque (≥ 0.3.2)
   * JuK
   * mpd (with [mpDris2](https://github.com/eonpatapon/mpDris2) daemon)
+  * Logitech Media Server (with [slimpris2](https://github.com/mavit/slimpris2) daemon)
   * Nuvola *aka* Google Music Frame
   * Pithos
   * Pragha (with MPRIS2 enabled under "Internet Services")
